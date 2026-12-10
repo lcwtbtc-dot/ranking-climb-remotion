@@ -1,0 +1,24 @@
+{
+  "name": "ranking-climb-remotion",
+  "version": "1.0.0",
+  "description": "Remotion recreation of the Text Arena leaderboard ranking climb motion graphic (1080x1920, 30fps, 8s).",
+  "private": false,
+  "scripts": {
+    "dev": "remotion studio src/index.ts",
+    "studio": "remotion studio src/index.ts",
+    "build": "remotion bundle src/index.ts",
+    "render": "remotion render src/index.ts RankingClimb out/ranking-climb.mp4 --codec=h264 --pixel-format=yuv420p",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.438",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "remotion": "4.0.438",
+    "zod": "4.3.6"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "typescript": "^5.8.2"
+  }
+}
